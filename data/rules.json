@@ -1,0 +1,28 @@
+[
+  {
+    "name": "payroll",
+    "contains": "PAYROLL RUN",
+    "category": "Payroll"
+  },
+  {
+    "name": "bank-service-fee",
+    "regex": "\\b(SERVICE FEE|WIRE TRANSFER FEE|ATM FEE)\\b",
+    "category": "Bank Fees"
+  },
+  {
+    "name": "savings-transfer",
+    "contains": "TRANSFER TO SAVINGS",
+    "category": "Owner Transfers"
+  },
+  {
+    "name": "owner-draw",
+    "contains": "OWNER DRAW",
+    "category": "Owner Transfers"
+  },
+  {
+    "name": "refund-credit",
+    "regex": "\\b(REFUND|REBATE)\\b",
+    "direction": "credit",
+    "category": "Refunds & Other Income"
+  }
+]

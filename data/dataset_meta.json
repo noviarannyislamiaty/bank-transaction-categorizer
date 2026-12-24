@@ -1,0 +1,44 @@
+{
+  "seed": 42,
+  "files": 24,
+  "labelled_transactions": 4551,
+  "injected_near_duplicates": 36,
+  "overlap_rows_between_exports": 126,
+  "banks": {
+    "harborline": "Harborline Credit Union (fictional)",
+    "northgate": "Northgate Trust (fictional)",
+    "quillmark": "Quillmark Bank (fictional)"
+  },
+  "accounts": [
+    {
+      "account_id": "ACCT-XX1001-DEMO",
+      "bank": "Harborline Credit Union (fictional)",
+      "client": "Bramble & Finch Design (fictional client)"
+    },
+    {
+      "account_id": "ACCT-XX2002-DEMO",
+      "bank": "Northgate Trust (fictional)",
+      "client": "Oakhurst Pet Clinic (fictional client)"
+    },
+    {
+      "account_id": "ACCT-XX3003-DEMO",
+      "bank": "Quillmark Bank (fictional)",
+      "client": "Larkspur Bakery (fictional client)"
+    },
+    {
+      "account_id": "ACCT-XX4004-DEMO",
+      "bank": "Harborline Credit Union (fictional)",
+      "client": "Pebbleford Joinery (fictional client)"
+    },
+    {
+      "account_id": "ACCT-XX5005-DEMO",
+      "bank": "Northgate Trust (fictional)",
+      "client": "Mossbank Tutoring Co (fictional client)"
+    },
+    {
+      "account_id": "ACCT-XX6006-DEMO",
+      "bank": "Quillmark Bank (fictional)",
+      "client": "Rookwood Print Studio (fictional client)"
+    }
+  ]
+}

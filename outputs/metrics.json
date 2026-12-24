@@ -1,0 +1,80 @@
+{
+  "data": {
+    "raw_rows": 4677,
+    "overlap_duplicates_removed": 126,
+    "unique_rows": 4551,
+    "label_match_rate": 1.0,
+    "train_rows_jan_sep": 3276,
+    "test_rows_oct_dec": 1275,
+    "categories": 17,
+    "accounts": 6,
+    "memory_merchants": 311
+  },
+  "threshold": 0.6,
+  "llm_fallback_enabled": false,
+  "ml_only_heldout": {
+    "n": 1275,
+    "accuracy": 0.9694,
+    "macro_f1": 0.9698
+  },
+  "hybrid_heldout": {
+    "n": 1275,
+    "coverage_auto": 0.9827,
+    "review_queue": 22,
+    "auto_accuracy": 0.9729,
+    "overall_accuracy_with_suggestions": 0.9694,
+    "overall_macro_f1_with_suggestions": 0.9698,
+    "review_suggestion_accuracy": 0.7727,
+    "by_source": {
+      "memory": {
+        "n": 941,
+        "accuracy": 0.9841
+      },
+      "ml": {
+        "n": 236,
+        "accuracy": 0.9195
+      },
+      "review": {
+        "n": 22,
+        "accuracy": 0.7727
+      },
+      "rule": {
+        "n": 76,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "unseen_merchants": {
+    "n": 160,
+    "ml_accuracy": 0.9812,
+    "auto_share": 0.9625
+  },
+  "duplicates": {
+    "flagged": 7,
+    "true_injected": 7,
+    "true_positives": 7,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "recurring": {
+    "detected_series": 104,
+    "true_recurring_series": 104,
+    "precision": 0.9904,
+    "recall": 0.9904,
+    "annualized_recurring_outflow": 735900.62
+  },
+  "time_saved_estimate": {
+    "assumptions": {
+      "manual_seconds_per_line": 30.0,
+      "review_seconds_per_line": 10.0,
+      "fix_seconds_per_error": 60.0
+    },
+    "manual_hours": 10.62,
+    "assisted_hours": 0.65,
+    "hours_saved": 9.98,
+    "percent_time_saved": 93.9,
+    "per_month_hours_saved": 3.33,
+    "lines_per_month": 425.0,
+    "auto_errors_in_test": 34
+  }
+}

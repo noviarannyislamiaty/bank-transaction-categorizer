@@ -1,0 +1,105 @@
+account_id,merchant,merchant_key,direction,category,cadence,occurrences,avg_amount,amount_cv,first_date,last_date,next_expected,is_fixed_amount,annualized_cost
+ACCT-XX1001-DEMO,Payroll Run,PAYROLL RUN,debit,Payroll,biweekly,26,2310.63,0.0578,2026-01-09,2026-12-25,2027-01-08,False,60282.62
+ACCT-XX1001-DEMO,Rookwood Property Mgmt,ROOKWOOD PROPERTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-16,2026-12-16,2027-01-15,True,21598.23
+ACCT-XX1001-DEMO,Zephyrine Realty Trust,ZEPHYRINE REALTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-05,2026-12-05,2027-01-04,True,21598.23
+ACCT-XX1001-DEMO,Pebbleford Assurance,PEBBLEFORD ASSURANCE,debit,Insurance,monthly,12,347.87,0.0,2026-01-13,2026-12-13,2027-01-12,True,4174.1
+ACCT-XX1001-DEMO,Emberlyn Power & Light,EMBERLYN POWER,debit,Utilities,monthly,12,188.52,0.2467,2026-01-21,2026-12-21,2027-01-20,False,2262.07
+ACCT-XX1001-DEMO,Emberlyn Water District,EMBERLYN WATER,debit,Utilities,monthly,12,186.81,0.2098,2026-01-25,2026-12-25,2027-01-24,False,2241.53
+ACCT-XX1001-DEMO,Kestrelby Energy Co,KESTRELBY ENERGY,debit,Utilities,monthly,12,180.82,0.2414,2026-01-23,2026-12-23,2027-01-22,False,2169.69
+ACCT-XX1001-DEMO,Harrowgate Gas Service,HARROWGATE GAS,debit,Utilities,monthly,7,179.08,0.1482,2026-06-22,2026-12-22,2027-01-21,False,2148.78
+ACCT-XX1001-DEMO,Saffronby Telecom,SAFFRONBY TELECOM,debit,Telecom & Internet,monthly,12,108.4,0.0,2026-01-14,2026-12-14,2027-01-13,True,1300.69
+ACCT-XX1001-DEMO,Quayside Wireless,QUAYSIDE WIRELESS,debit,Telecom & Internet,monthly,12,82.3,0.0,2026-01-19,2026-12-19,2027-01-18,True,987.52
+ACCT-XX1001-DEMO,Kindlewood Invoicing A,KINDLEWOOD INVOICING,debit,Software Subscriptions,monthly,12,78.99,0.0,2026-01-24,2026-12-24,2027-01-23,True,947.8
+ACCT-XX1001-DEMO,Saffronby Backup Cloud,SAFFRONBY BACKUP,debit,Software Subscriptions,monthly,12,78.99,0.0,2026-01-12,2026-12-12,2027-01-11,True,947.8
+ACCT-XX1001-DEMO,Copperleaf Forms App,COPPERLEAF FORMS,debit,Software Subscriptions,monthly,12,48.99,0.0,2026-01-25,2026-12-25,2027-01-24,True,587.83
+ACCT-XX1001-DEMO,Quayside Software,QUAYSIDE SOFTWARE,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-18,2026-12-18,2027-01-17,True,347.85
+ACCT-XX1001-DEMO,Umberfield Labs,UMBERFIELD LABS,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-17,2026-12-17,2027-01-16,True,347.85
+ACCT-XX1001-DEMO,Bramblecot App Suite,BRAMBLECOT APP,debit,Software Subscriptions,monthly,12,14.99,0.0,2026-01-12,2026-12-12,2027-01-11,True,179.87
+ACCT-XX1001-DEMO,Kestrelby Design Cloud,KESTRELBY DESIGN,debit,Software Subscriptions,monthly,12,11.99,0.0,2026-01-16,2026-12-16,2027-01-15,True,143.87
+ACCT-XX1001-DEMO,Emberlyn Chat Software,EMBERLYN CHAT,debit,Software Subscriptions,monthly,12,8.99,0.0,2026-01-03,2026-12-03,2027-01-02,True,107.87
+ACCT-XX2002-DEMO,Payroll Run,PAYROLL RUN,debit,Payroll,biweekly,26,2312.2,0.0561,2026-01-09,2026-12-25,2027-01-08,False,60323.63
+ACCT-XX2002-DEMO,Ashgrove Realty Trust,ASHGROVE REALTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-17,2026-12-17,2027-01-16,True,21598.23
+ACCT-XX2002-DEMO,Umberfield Property Mgmt,UMBERFIELD PROPERTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-08,2026-12-08,2027-01-07,True,21598.23
+ACCT-XX2002-DEMO,Ivybridge Assurance,IVYBRIDGE ASSURANCE,debit,Insurance,monthly,12,322.17,0.0,2026-01-20,2026-12-20,2027-01-19,True,3865.72
+ACCT-XX2002-DEMO,Jasperton Mutual Insurance,JASPERTON MUTUAL,debit,Insurance,monthly,12,299.44,0.0,2026-01-19,2026-12-19,2027-01-18,True,3592.98
+ACCT-XX2002-DEMO,Kestrelby Energy Co,KESTRELBY ENERGY,debit,Utilities,monthly,12,208.17,0.2154,2026-01-24,2026-12-24,2027-01-23,False,2497.79
+ACCT-XX2002-DEMO,Oakhurst Telecom,OAKHURST TELECOM,debit,Telecom & Internet,monthly,12,139.3,0.0,2026-01-27,2026-12-27,2027-01-26,True,1671.46
+ACCT-XX2002-DEMO,Thistledown Fiber Net,THISTLEDOWN FIBER,debit,Telecom & Internet,monthly,12,103.08,0.0,2026-01-15,2026-12-15,2027-01-14,True,1236.86
+ACCT-XX2002-DEMO,Thistledown Wireless,THISTLEDOWN WIRELESS,debit,Telecom & Internet,monthly,10,80.65,0.0,2026-03-25,2026-12-25,2027-01-24,True,967.72
+ACCT-XX2002-DEMO,Ivybridge Analytics,IVYBRIDGE ANALYTICS,debit,Software Subscriptions,monthly,12,48.99,0.0,2026-01-06,2026-12-06,2027-01-05,True,587.83
+ACCT-XX2002-DEMO,Quayside Invoicing App,QUAYSIDE INVOICING,debit,Software Subscriptions,monthly,12,48.99,0.0,2026-01-26,2026-12-26,2027-01-25,True,587.83
+ACCT-XX2002-DEMO,Hollowell Forms App,HOLLOWELL FORMS,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-01,2026-12-01,2026-12-31,True,347.85
+ACCT-XX2002-DEMO,Pebbleford Chat Software,PEBBLEFORD CHAT,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-01,2026-12-01,2026-12-31,True,347.85
+ACCT-XX2002-DEMO,Cindervale Backup Cloud,CINDERVALE BACKUP,debit,Software Subscriptions,monthly,12,14.99,0.0,2026-01-12,2026-12-12,2027-01-11,True,179.87
+ACCT-XX2002-DEMO,Nettlecombe Cloudworks,NETTLECOMBE CLOUDWORKS,debit,Software Subscriptions,monthly,10,11.99,0.0,2026-03-21,2026-12-21,2027-01-20,True,143.87
+ACCT-XX3003-DEMO,Payroll Run Ach Debit,PAYROLL RUN,debit,Payroll,biweekly,26,2306.58,0.0482,2026-01-09,2026-12-25,2027-01-08,False,60177.14
+ACCT-XX3003-DEMO,Harrowgate Property Mg Ach Debit,HARROWGATE PROPERTY,debit,Rent & Lease,monthly,10,1800.0,0.0,2026-03-26,2026-12-26,2027-01-25,True,21598.23
+ACCT-XX3003-DEMO,Quayside Realty Trust Autopay,QUAYSIDE REALTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-02,2026-12-02,2027-01-01,True,21598.23
+ACCT-XX3003-DEMO,Bramblecot Assurance Recurring Pmt,BRAMBLECOT ASSURANCE,debit,Insurance,monthly,12,399.48,0.0,2026-01-14,2026-12-14,2027-01-13,True,4793.37
+ACCT-XX3003-DEMO,Copperleaf Mutual Insu Recurring Pmt,COPPERLEAF MUTUAL,debit,Insurance,monthly,6,300.21,0.0,2026-07-13,2026-12-13,2027-01-12,True,3602.22
+ACCT-XX3003-DEMO,Glimmerton Energy Co Ach Debit,GLIMMERTON ENERGY,debit,Utilities,monthly,12,178.07,0.1376,2026-01-02,2026-12-02,2027-01-01,False,2136.7
+ACCT-XX3003-DEMO,Ashgrove Water Distric Autopay,ASHGROVE WATER,debit,Utilities,monthly,12,166.86,0.2306,2026-01-19,2026-12-19,2027-01-18,False,2002.1
+ACCT-XX3003-DEMO,Hollowell Analytics Ach Debit,HOLLOWELL ANALYTICS,debit,Software Subscriptions,monthly,12,98.99,0.0,2026-01-17,2026-12-17,2027-01-16,True,1187.78
+ACCT-XX3003-DEMO,Pebbleford Cloudworks Autopay,PEBBLEFORD CLOUDWORKS,debit,Software Subscriptions,monthly,12,98.99,0.0,2026-01-15,2026-12-15,2027-01-14,True,1187.78
+ACCT-XX3003-DEMO,Vellacourt Wireless Autopay,VELLACOURT WIRELESS,debit,Telecom & Internet,monthly,12,93.28,0.0,2026-01-17,2026-12-17,2027-01-16,True,1119.27
+ACCT-XX3003-DEMO,Saffronby App Suite Autopay,SAFFRONBY APP,debit,Software Subscriptions,monthly,12,78.99,0.0,2026-01-04,2026-12-04,2027-01-03,True,947.8
+ACCT-XX3003-DEMO,Saffronby Fiber Net Ach Debit,SAFFRONBY FIBER,debit,Telecom & Internet,monthly,12,61.23,0.0,2026-01-05,2026-12-05,2027-01-04,True,734.7
+ACCT-XX3003-DEMO,Glimmerton Telecom Ach Debit,GLIMMERTON TELECOM,debit,Telecom & Internet,monthly,12,58.68,0.0,2026-01-07,2026-12-07,2027-01-06,True,704.1
+ACCT-XX3003-DEMO,Hollowell Software Recurring Pmt,HOLLOWELL SOFTWARE,debit,Software Subscriptions,monthly,12,48.99,0.0,2026-01-15,2026-12-15,2027-01-14,True,587.83
+ACCT-XX3003-DEMO,Kindlewood Chat Softwa Recurring Pmt,KINDLEWOOD CHAT,debit,Software Subscriptions,monthly,12,48.99,0.0,2026-01-10,2026-12-10,2027-01-09,True,587.83
+ACCT-XX3003-DEMO,Nettlecombe Backup Clo Autopay,NETTLECOMBE BACKUP,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-27,2026-12-27,2027-01-26,True,347.85
+ACCT-XX3003-DEMO,Ivybridge Design Cloud Ach Debit,IVYBRIDGE DESIGN,debit,Software Subscriptions,monthly,12,18.99,0.0,2026-01-15,2026-12-15,2027-01-14,True,227.86
+ACCT-XX3003-DEMO,Oakhurst Labs Ach Debit,OAKHURST LABS,debit,Software Subscriptions,monthly,12,18.99,0.0,2026-01-10,2026-12-10,2027-01-09,True,227.86
+ACCT-XX3003-DEMO,Larkspur Invoicing App Recurring Pmt,LARKSPUR INVOICING,debit,Software Subscriptions,monthly,12,14.99,0.0,2026-01-06,2026-12-06,2027-01-05,True,179.87
+ACCT-XX4004-DEMO,Payroll Run,PAYROLL RUN,debit,Payroll,biweekly,26,2304.37,0.0585,2026-01-09,2026-12-25,2027-01-08,False,60119.39
+ACCT-XX4004-DEMO,Juniper Property Mgmt,JUNIPER PROPERTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-19,2026-12-19,2027-01-18,True,21598.23
+ACCT-XX4004-DEMO,Rookwood Realty Trust,ROOKWOOD REALTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-12,2026-12-12,2027-01-11,True,21598.23
+ACCT-XX4004-DEMO,Quayside Mutual Insurance,QUAYSIDE MUTUAL,debit,Insurance,monthly,12,338.92,0.0,2026-01-24,2026-12-24,2027-01-23,True,4066.71
+ACCT-XX4004-DEMO,Kestrelby Energy Co,KESTRELBY ENERGY,debit,Utilities,monthly,7,237.98,0.286,2026-06-19,2026-12-19,2027-01-18,False,2855.49
+ACCT-XX4004-DEMO,Oakhurst Power & Light,OAKHURST POWER,debit,Utilities,monthly,12,189.9,0.2384,2026-01-06,2026-12-06,2027-01-05,False,2278.66
+ACCT-XX4004-DEMO,Harrowgate Gas Service,HARROWGATE GAS,debit,Utilities,monthly,12,176.83,0.2295,2026-01-26,2026-12-26,2027-01-25,False,2121.79
+ACCT-XX4004-DEMO,Quayside Wireless,QUAYSIDE WIRELESS,debit,Telecom & Internet,monthly,12,152.84,0.0,2026-01-06,2026-12-06,2027-01-05,True,1833.93
+ACCT-XX4004-DEMO,Willowmere Telecom,WILLOWMERE TELECOM,debit,Telecom & Internet,monthly,12,84.71,0.0,2026-01-16,2026-12-16,2027-01-15,True,1016.44
+ACCT-XX4004-DEMO,Elmsworth Cloudworks,ELMSWORTH CLOUDWORKS,debit,Software Subscriptions,monthly,12,78.99,0.0,2026-01-17,2026-12-17,2027-01-16,True,947.8
+ACCT-XX4004-DEMO,Driftmoor Labs,DRIFTMOOR LABS,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-13,2026-12-13,2027-01-12,True,347.85
+ACCT-XX4004-DEMO,Zephyrine Forms App,ZEPHYRINE FORMS,debit,Software Subscriptions,monthly,10,28.99,0.0,2026-03-02,2026-12-02,2027-01-01,True,347.85
+ACCT-XX4004-DEMO,Dovetail Chat Software,DOVETAIL CHAT,debit,Software Subscriptions,monthly,12,18.99,0.0,2026-01-17,2026-12-17,2027-01-16,True,227.86
+ACCT-XX4004-DEMO,Willowmere App Suite,WILLOWMERE APP,debit,Software Subscriptions,monthly,12,18.99,0.0,2026-01-01,2026-12-01,2026-12-31,True,227.86
+ACCT-XX4004-DEMO,Foxglove Backup Cloud,FOXGLOVE BACKUP,debit,Software Subscriptions,monthly,12,11.99,0.0,2026-01-07,2026-12-07,2027-01-06,True,143.87
+ACCT-XX5005-DEMO,Payroll Run,PAYROLL RUN,debit,Payroll,biweekly,26,2291.57,0.0543,2026-01-09,2026-12-25,2027-01-08,False,59785.5
+ACCT-XX5005-DEMO,Dovetail Realty Trust,DOVETAIL REALTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-17,2026-12-17,2027-01-16,True,21598.23
+ACCT-XX5005-DEMO,Kestrelby Property Mgmt,KESTRELBY PROPERTY,debit,Rent & Lease,monthly,10,1800.0,0.0,2026-03-16,2026-12-16,2027-01-15,True,21598.23
+ACCT-XX5005-DEMO,Emberlyn Power & Light,EMBERLYN POWER,debit,Utilities,monthly,12,191.05,0.2778,2026-01-10,2026-12-10,2027-01-09,False,2292.41
+ACCT-XX5005-DEMO,Rookwood Gas Service,ROOKWOOD GAS,debit,Utilities,monthly,12,177.04,0.2202,2026-01-01,2026-12-01,2026-12-31,False,2124.28
+ACCT-XX5005-DEMO,Emberlyn Energy Co,EMBERLYN ENERGY,debit,Utilities,monthly,12,174.95,0.2149,2026-01-27,2026-12-27,2027-01-26,False,2099.26
+ACCT-XX5005-DEMO,Yarrowby Mutual Insurance,YARROWBY MUTUAL,debit,Insurance,monthly,12,141.45,0.0,2026-01-23,2026-12-23,2027-01-22,True,1697.26
+ACCT-XX5005-DEMO,Foxglove Fiber Net,FOXGLOVE FIBER,debit,Telecom & Internet,monthly,12,138.9,0.0,2026-01-12,2026-12-12,2027-01-11,True,1666.66
+ACCT-XX5005-DEMO,Foxglove Telecom,FOXGLOVE TELECOM,debit,Telecom & Internet,monthly,12,115.69,0.0,2026-01-17,2026-12-17,2027-01-16,True,1388.17
+ACCT-XX5005-DEMO,Willowmere Invoicing App,WILLOWMERE INVOICING,debit,Software Subscriptions,monthly,12,98.99,0.0,2026-01-05,2026-12-05,2027-01-04,True,1187.78
+ACCT-XX5005-DEMO,Quayside Wireless,QUAYSIDE WIRELESS,debit,Telecom & Internet,monthly,12,94.4,0.0,2026-01-18,2026-12-18,2027-01-17,True,1132.71
+ACCT-XX5005-DEMO,Zephyrine Backup Cloud,ZEPHYRINE BACKUP,debit,Software Subscriptions,monthly,12,78.99,0.0,2026-01-09,2026-12-09,2027-01-08,True,947.8
+ACCT-XX5005-DEMO,Kestrelby Analytics,KESTRELBY ANALYTICS,debit,Software Subscriptions,monthly,12,48.99,0.0,2026-01-17,2026-12-17,2027-01-16,True,587.83
+ACCT-XX5005-DEMO,Driftmoor Forms App,DRIFTMOOR FORMS,debit,Software Subscriptions,monthly,12,18.99,0.0,2026-01-20,2026-12-20,2027-01-19,True,227.86
+ACCT-XX5005-DEMO,Mossbank Labs,MOSSBANK LABS,debit,Software Subscriptions,monthly,12,14.99,0.0,2026-01-19,2026-12-19,2027-01-18,True,179.87
+ACCT-XX5005-DEMO,Yarrowby Cloudworks,YARROWBY CLOUDWORKS,debit,Software Subscriptions,monthly,12,11.99,0.0,2026-01-13,2026-12-13,2027-01-12,True,143.87
+ACCT-XX6006-DEMO,Payroll Run Ach Debit,PAYROLL RUN,debit,Payroll,biweekly,26,2303.29,0.0433,2026-01-09,2026-12-25,2027-01-08,False,60091.24
+ACCT-XX6006-DEMO,Quayside Realty Trust Autopay,QUAYSIDE REALTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-18,2026-12-18,2027-01-17,True,21598.23
+ACCT-XX6006-DEMO,Zephyrine Property Mgm Ach Debit,ZEPHYRINE PROPERTY,debit,Rent & Lease,monthly,12,1800.0,0.0,2026-01-01,2026-12-01,2026-12-31,True,21598.23
+ACCT-XX6006-DEMO,Kestrelby Assurance Autopay,KESTRELBY ASSURANCE,debit,Insurance,monthly,12,486.8,0.0,2026-01-12,2026-12-12,2027-01-11,True,5841.12
+ACCT-XX6006-DEMO,Juniper Mutual Insuran Ach Debit,JUNIPER MUTUAL,debit,Insurance,monthly,12,416.22,0.0,2026-01-05,2026-12-05,2027-01-04,True,4994.23
+ACCT-XX6006-DEMO,Ivybridge Law Group Debit Card,IVYBRIDGE LAW,debit,Professional Fees,quarterly,3,675.8,0.225,2026-06-04,2026-12-06,2027-03-07,False,2703.58
+ACCT-XX6006-DEMO,Kestrelby Gas Service Recurring Pmt,KESTRELBY GAS,debit,Utilities,monthly,12,178.59,0.1791,2026-01-22,2026-12-22,2027-01-21,False,2142.85
+ACCT-XX6006-DEMO,Kindlewood Water Distr Ach Debit,KINDLEWOOD WATER,debit,Utilities,monthly,12,178.16,0.224,2026-01-08,2026-12-08,2027-01-07,False,2137.7
+ACCT-XX6006-DEMO,Umberfield Energy Co Recurring Pmt,UMBERFIELD ENERGY,debit,Utilities,monthly,12,175.53,0.2498,2026-01-07,2026-12-07,2027-01-06,False,2106.18
+ACCT-XX6006-DEMO,Thistledown Wireless Recurring Pmt,THISTLEDOWN WIRELESS,debit,Telecom & Internet,monthly,12,123.57,0.0,2026-01-05,2026-12-05,2027-01-04,True,1482.72
+ACCT-XX6006-DEMO,Harrowgate Telecom Ach Debit,HARROWGATE TELECOM,debit,Telecom & Internet,monthly,12,107.01,0.0,2026-01-22,2026-12-22,2027-01-21,True,1284.01
+ACCT-XX6006-DEMO,Kindlewood App Suite Ach Debit,KINDLEWOOD APP,debit,Software Subscriptions,monthly,12,98.99,0.0,2026-01-25,2026-12-25,2027-01-24,True,1187.78
+ACCT-XX6006-DEMO,Emberlyn Fiber Net Recurring Pmt,EMBERLYN FIBER,debit,Telecom & Internet,monthly,12,98.83,0.0,2026-01-11,2026-12-11,2027-01-10,True,1185.86
+ACCT-XX6006-DEMO,Driftmoor Invoicing Ap Recurring Pmt,DRIFTMOOR INVOICING,debit,Software Subscriptions,monthly,12,78.99,0.0,2026-01-12,2026-12-12,2027-01-11,True,947.8
+ACCT-XX6006-DEMO,Thistledown Labs Ach Debit,THISTLEDOWN LABS,debit,Software Subscriptions,monthly,8,78.99,0.0,2026-05-12,2026-12-12,2027-01-11,True,947.8
+ACCT-XX6006-DEMO,Elmsworth Chat Softwar Autopay,ELMSWORTH CHAT,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-16,2026-12-16,2027-01-15,True,347.85
+ACCT-XX6006-DEMO,Foxglove Cloudworks Ach Debit,FOXGLOVE CLOUDWORKS,debit,Software Subscriptions,monthly,12,28.99,0.0,2026-01-14,2026-12-14,2027-01-13,True,347.85
+ACCT-XX6006-DEMO,Umberfield Forms App Recurring Pmt,UMBERFIELD FORMS,debit,Software Subscriptions,monthly,10,18.99,0.0,2026-03-17,2026-12-17,2027-01-16,True,227.86
+ACCT-XX6006-DEMO,Greystone Analytics Autopay,GREYSTONE ANALYTICS,debit,Software Subscriptions,monthly,9,14.99,0.0,2026-04-23,2026-12-23,2027-01-22,True,179.87
+ACCT-XX6006-DEMO,Hollowell Backup Cloud Ach Debit,HOLLOWELL BACKUP,debit,Software Subscriptions,monthly,12,14.99,0.0,2026-01-21,2026-12-21,2027-01-20,True,179.87
+ACCT-XX6006-DEMO,Jasperton Software Recurring Pmt,JASPERTON SOFTWARE,debit,Software Subscriptions,monthly,12,8.99,0.0,2026-01-04,2026-12-04,2027-01-03,True,107.87
